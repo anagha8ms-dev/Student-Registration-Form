@@ -17,9 +17,43 @@ A simple and responsive Student Registration Form built using React and Tailwind
 - Tailwind CSS
 - Vite
 
+
+## Project Structure
+
+```text
+Student_Form/
+│
+├── public/
+│
+├── src/
+│   ├── components/
+│   │   ├── StudentForm.jsx
+│   │   └── StudentDetails.jsx
+│   │
+│   ├── App.jsx
+│   ├── index.css
+│   └── main.jsx
+│
+├── .gitignore
+├── eslint.config.js
+├── index.html
+├── package.json
+├── package-lock.json
+├── README.md
+└── vite.config.js
+```
+
+## Components Description
+
+- **App.jsx** – Manages form state, input changes, form submission, and main layout.
+- **StudentForm.jsx** – Contains student input fields, course dropdown, gender radio buttons, and submit button.
+- **StudentDetails.jsx** – Displays the submitted student information after successful registration.
+
+
+
 ## Installation
 
-1. Clone the repository
+1. Clone the repository : https://github.com/anagha8ms-dev/Student-Registration-Form.git
 2. Install dependencies:
 
    npm install
@@ -30,24 +64,5 @@ A simple and responsive Student Registration Form built using React and Tailwind
 
 ## Author
 Anagha M S
-
-
-# React + Vite
-
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
-
-Currently, two official plugins are available:
-
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
-
-## React Compiler
-
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
-
-## Expanding the ESLint configuration
-
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
-
 
 
